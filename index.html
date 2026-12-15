@@ -1,0 +1,936 @@
+<!DOCTYPE hyml>
+<html lang="es"> <!-- lenguaje -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Studio | Diseño web para clínicas dentales</title>
+    <meta name="description" content="Dental Studio es un sitio web demostrativo para clínicas dentales, con diseño responsivo, especialidades odontológicas, equipo profesional e integración de WhatsApp.">
+    <meta name="author" content="Bárbara Saldaña">
+    <meta property="og:title" content="Dental Studio">
+    <meta property="og:description" content="Proyecto de diseño y desarrollo web para clínicas dentales.">
+    <meta property="og:type" content="website">     
+    <meta property="og:locale" content="es_MX">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="style.css"> <!-- Enlace al CSS -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="aviso-demo">
+    Proyecto demostrativo de diseño web |
+    Desarrollado por Bárbara Saldaña
+</div>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">Dental Studio</div>
+
+            <button class="menu-hamburguesa"
+        id="menu-hamburguesa"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="menu">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+    <ul class="menu" id="menu">
+
+    <li><a href="#inicio">Inicio</a></li>
+
+    <li><a href="#nosotros">Nosotros</a></li>
+
+    <li><a href="#tratamientos">Especialidades</a></li>
+
+    <li><a href="#equipo">Nuestro equipo</a></li>
+
+    <li><a href="#testimonios">Testimonios</a></li>
+
+    <li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+        </nav>
+    </header>
+
+<main>
+
+    <!-- Presentación principal del consultorio -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-contenido">
+            <h1>Tu sonrisa, nuestra prioridad</h1>
+
+            <p>
+                Atención dental profesional en un ambiente
+                cómodo, seguro y de confianza.
+            </p>
+        </div>
+
+    </section>
+
+<!-- SECCIÓN NOSOTROS -->
+
+<section id="nosotros" class="nosotros">
+
+    <p class="subtitulo-nosotros">
+        CONOCE DENTAL STUDIO
+    </p>
+
+    <h2>Nosotros</h2>
+
+    <!-- Historia del consultorio -->
+
+    <div class="nosotros-contenido">
+
+        <div class="nosotros-imagen">
+            <img src="img/equipo.jpg"
+            alt="Equipo de Dental Studio">
+        </div>
+
+        <div class="nosotros-texto">
+
+            <h3>Nuestra historia</h3>
+
+            <p>
+                Dental Studio nace con el propósito de
+                transformar la experiencia de acudir al
+                dentista, ofreciendo una atención integral,
+                humana y personalizada.
+            </p>
+
+            <p>
+                Nuestro compromiso es cuidar tu salud bucal
+                y acompañarte en cada etapa de tu tratamiento,
+                en un ambiente cómodo y de confianza.
+            </p>
+
+            <p class="frase-nosotros">
+                Tu bienestar es nuestra prioridad.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Contadores de experiencia -->
+
+    <div class="estadisticas">
+
+        <div class="estadistica">
+            <span class="contador" data-meta="15">15</span>
+            <p>Años de experiencia</p>
+        </div>
+
+        <div class="estadistica">
+            <span class="contador" data-meta="5000">5,000</span>
+            <p>Pacientes atendidos</p>
+        </div>
+
+        <div class="estadistica">
+            <span class="contador" data-meta="3">3</span>
+            <p>Sucursales</p>
+        </div>
+
+        <div class="estadistica">
+            <span class="contador" data-meta="9">9</span>
+            <p>Odontólogos</p>
+        </div>
+
+    </div>
+
+    <p class="nota-demo">
+        Cifras ilustrativas de un proyecto demostrativo.
+    </p>
+
+    <!-- Por qué elegirnos -->
+
+    <h3 class="titulo-valores">¿Por qué elegirnos?</h3>
+
+    <div class="valores">
+
+        <div class="valor">
+            <h4>Atención personalizada</h4>
+            <p>
+                Tratamientos adaptados a las necesidades
+                de cada paciente.
+            </p>
+        </div>
+
+        <div class="valor">
+            <h4>Higiene y bioseguridad</h4>
+            <p>
+                Protocolos de limpieza, desinfección
+                y esterilización.
+            </p>
+        </div>
+
+        <div class="valor">
+            <h4>Profesionales capacitados</h4>
+            <p>
+                Preparación profesional y actualización
+                continua.
+            </p>
+        </div>
+
+        <div class="valor">
+            <h4>Tecnología dental</h4>
+            <p>
+                Equipamiento para el diagnóstico
+                y tratamiento odontológico.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Tratamientos -->
+    
+<!-- Sección de especialidades dentales -->
+
+<section id="tratamientos" class="especialidades">
+
+    <h2>Especialidades</h2>
+
+    <div class="carrusel">
+
+        <button class="flecha anterior" id="anterior"
+                aria-label="Anterior">
+            &#10094;
+        </button>
+
+        <div class="carrusel-ventana">
+
+            <div class="carrusel-pista" id="pista">
+
+                
+<!-- Especialidad 1 -->
+<div class="tarjeta">
+    <img src="img/ortodoncia.jpg" alt="Ortodoncia">
+    <h3>Ortodoncia</h3>
+    <p>
+        Corrige la posición de los dientes y mejora
+        la mordida mediante brackets o alineadores.
+    </p>
+</div>
+
+<!-- Especialidad 2 -->
+<div class="tarjeta">
+    <img src="img/endodoncia.jpg" alt="Endodoncia">
+    <h3>Endodoncia</h3>
+    <p>
+        Trata el interior del diente cuando existe
+        inflamación o infección, ayudando a conservarlo.
+    </p>
+</div>
+
+<!-- Especialidad 3 -->
+<div class="tarjeta">
+    <img src="img/periodoncia.jpg" alt="Periodoncia">
+    <h3>Periodoncia</h3>
+    <p>
+        Previene y trata enfermedades de las encías
+        y los tejidos que sostienen los dientes.
+    </p>
+</div>
+
+<!-- Especialidad 4 -->
+<div class="tarjeta">
+    <img src="img/odontopediatria.jpg" alt="Odontopediatría">
+    <h3>Odontopediatría</h3>
+    <p>
+        Brinda atención dental especializada a niños
+        y adolescentes, cuidando su salud bucal
+        desde temprana edad.
+    </p>
+</div>
+
+<!-- Especialidad 5 -->
+<div class="tarjeta">
+    <img src="img/cirugia.jpg" alt="Cirugía oral">
+    <h3>Cirugía oral</h3>
+    <p>
+        Realiza procedimientos quirúrgicos en la boca,
+        como extracciones dentales y retiro de
+        muelas del juicio.
+    </p>
+</div>
+
+<!-- Especialidad 6 -->
+<div class="tarjeta">
+    <img src="img/implantologia.jpg" alt="Implantología">
+    <h3>Implantología</h3>
+    <p>
+        Permite reemplazar dientes perdidos mediante
+        implantes dentales para recuperar la función
+        y apariencia de la sonrisa.
+    </p>
+</div>
+
+<!-- Especialidad 7 -->
+<div class="tarjeta">
+    <img src="img/protesis.jpg" alt="Prótesis dental">
+    <h3>Prótesis dental</h3>
+    <p>
+        Restaura o reemplaza dientes dañados o ausentes
+        mediante coronas, puentes y prótesis dentales.
+    </p>
+</div>
+
+<!-- Especialidad 8 -->
+<div class="tarjeta">
+    <img src="img/estetica.jpg" alt="Odontología estética">
+    <h3>Odontología estética</h3>
+    <p>
+        Mejora la apariencia de la sonrisa mediante
+        tratamientos como blanqueamiento dental,
+        carillas y restauraciones estéticas.
+    </p>
+</div>
+
+<!-- Especialidad 9 -->
+<div class="tarjeta">
+    <img src="img/preventiva.jpg" alt="Odontología preventiva">
+    <h3>Odontología preventiva</h3>
+    <p>
+        Ayuda a prevenir caries y enfermedades bucales
+        mediante revisiones, limpiezas profesionales
+        y orientación sobre higiene dental.
+    </p>
+</div>
+
+
+            </div>
+
+        </div>
+
+        <button class="flecha siguiente" id="siguiente"
+                aria-label="Siguiente">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- Indicadores del carrusel -->
+    <div class="indicadores">
+        <button class="punto activo" aria-label="Grupo 1"></button>
+        <button class="punto" aria-label="Grupo 2"></button>
+        <button class="punto" aria-label="Grupo 3"></button>
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN NUESTRO EQUIPO -->
+
+<section id="equipo" class="equipo">
+
+    <p class="subtitulo-equipo">
+        PROFESIONALES AL CUIDADO DE TU SONRISA
+    </p>
+
+    <h2>Nuestro equipo</h2>
+
+    <p class="introduccion-equipo">
+        Conoce a los profesionales que te acompañarán
+        en el cuidado de tu salud bucal.
+    </p>
+
+    <div class="equipo-contenedor">
+
+        <!-- Odontólogo 1 -->
+
+        <article class="doctor">
+
+            <img src="img/dentista1.png"
+            alt="Retrato de odontóloga">
+
+            <div class="doctor-info">
+
+                <h3>Dra. Sofía Martínez</h3>
+
+                <p class="especialidad-doctor">
+                    Ortodoncia
+                </p>
+
+                <hr>
+
+                <p class="formacion-doctor">
+                    Universidad Nacional Autónoma de México
+                </p>
+
+                <p class="cedula-doctor">
+                    Cédula profesional: pendiente
+                </p>
+
+                <p class="descripcion-doctor">
+                    Atención enfocada en mejorar la
+                    posición de los dientes, la mordida
+                    y la armonía de tu sonrisa.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- Odontólogo 2 -->
+
+        <article class="doctor">
+
+            <img src="img/dentista2.png"
+            alt="Retrato de odontólogo">
+
+            <div class="doctor-info">
+
+                <h3>Dr. Alejandro García</h3>
+
+                <p class="especialidad-doctor">
+                    Endodoncia
+                </p>
+
+                <hr>
+
+                <p class="formacion-doctor">
+                    Universidad Nacional Autónoma de México
+                </p>
+
+                <p class="cedula-doctor">
+                    Cédula profesional: pendiente
+                </p>
+
+                <p class="descripcion-doctor">
+                    Comprometido con la conservación
+                    de tus dientes y el tratamiento
+                    de enfermedades de la pulpa dental.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- Odontólogo 3 -->
+
+        <article class="doctor">
+
+            <img src="img/dentista3.png"
+            alt="Retrato de odontóloga">
+
+            <div class="doctor-info">
+
+                <h3>Dra. Valeria López</h3>
+
+                <p class="especialidad-doctor">
+                    Odontopediatría
+                </p>
+
+                <hr>
+
+                <p class="formacion-doctor">
+                    Universidad Nacional Autónoma de México
+                </p>
+
+                <p class="cedula-doctor">
+                    Cédula profesional: pendiente
+                </p>
+
+                <p class="descripcion-doctor">
+                    Dedicada al cuidado de la salud
+                    bucal infantil, promoviendo una
+                    experiencia dental agradable.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="nota-demo">
+        Perfiles ficticios para fines demostrativos.
+    </p>
+
+</section>
+
+
+<!-- SECCIÓN TESTIMONIOS -->
+
+<section id="testimonios" class="testimonios">
+
+    <p class="subtitulo-testimonios">
+        EXPERIENCIAS QUE INSPIRAN CONFIANZA
+    </p>
+
+    <h2>Lo que dicen nuestros pacientes</h2>
+
+    <div class="testimonios-carrusel">
+
+        <button id="testimonio-anterior"
+                class="flecha"
+                aria-label="Testimonios anteriores">
+            &#10094;
+        </button>
+
+        <div class="testimonios-ventana">
+
+            <div class="testimonios-pista"
+            id="testimonios-pista">
+
+                <!-- Testimonio 1 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            Desde mi primera consulta me sentí
+                            muy cómoda. Me explicaron todo el
+                            tratamiento y resolvieron mis dudas.
+                        </p>
+
+                        <h3>María G.</h3>
+                        <span class="tratamiento-paciente">
+                            Ortodoncia
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonio 2 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            Excelente atención. El equipo me
+                            transmitió mucha tranquilidad
+                            durante mi tratamiento.
+                        </p>
+
+                        <h3>Carlos R.</h3>
+                        <span class="tratamiento-paciente">
+                            Endodoncia
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonio 3 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            Me encantó la atención personalizada
+                            y la dedicación de los doctores.
+                        </p>
+
+                        <h3>Andrea M.</h3>
+                        <span class="tratamiento-paciente">
+                            Odontología estética
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonio 4 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            La paciencia y el trato con mi hijo
+                            hicieron que su visita fuera una
+                            experiencia muy agradable.
+                        </p>
+
+                        <h3>Laura P.</h3>
+                        <span class="tratamiento-paciente">
+                            Odontopediatría
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonio 5 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            Recibí una explicación clara
+                            de cada etapa de mi tratamiento.
+                        </p>
+
+                        <h3>Miguel H.</h3>
+                        <span class="tratamiento-paciente">
+                            Implantología
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Testimonio 6 -->
+
+                <article class="testimonio">
+                    <div class="testimonio-contenido">
+                        <span class="comillas">“</span>
+                        <div class="estrellas">★★★★★</div>
+
+                        <p class="opinion">
+                            El personal fue muy amable y me
+                            enseñó cómo cuidar mejor mis encías.
+                        </p>
+
+                        <h3>Daniela S.</h3>
+                        <span class="tratamiento-paciente">
+                            Periodoncia
+                        </span>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+        <button id="testimonio-siguiente"
+                class="flecha"
+                aria-label="Testimonios siguientes">
+            &#10095;
+        </button>
+
+    </div>
+
+    <div class="indicadores-testimonios">
+
+        <button class="punto-testimonio activo"
+                aria-label="Grupo 1"></button>
+
+        <button class="punto-testimonio"
+                aria-label="Grupo 2"></button>
+
+        <button class="punto-testimonio"
+                aria-label="Grupo 3"></button>
+
+    </div>
+
+    <p class="nota-demo">
+        Testimonios ficticios para fines demostrativos.
+    </p>
+
+</section>
+
+
+<!-- LLAMADA A LA ACCIÓN -->
+
+<section class="agenda-cita">
+
+    <h2>Tu nueva sonrisa comienza aquí</h2>
+
+    <p>
+        Agenda tu cita y da el primer paso
+        para cuidar tu salud bucal.
+    </p>
+
+    <a href="https://wa.me/5255XXXXXXXX?text=Hola%2C%20me%20gustaria%20agendar%20una%20cita."
+    class="boton-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Agenda por WhatsApp
+
+    </a>
+
+</section>
+
+
+<!-- SECCIÓN CONTACTO -->
+
+<section id="contacto" class="contacto">
+
+    <p class="subtitulo-contacto">
+        ESTAMOS PARA ATENDERTE
+    </p>
+
+    <h2>Contacto</h2>
+
+    <p class="introduccion-contacto">
+        Estamos listos para ayudarte a cuidar tu sonrisa.
+    </p>
+
+    <div class="contacto-contenedor">
+
+        <!-- Ubicación -->
+
+        <div class="contacto-tarjeta">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Ubicación</h3>
+
+            <p>Ciudad de México, México</p>
+
+            <p>Dirección por confirmar</p>
+
+        </div>
+
+        <!-- Horarios -->
+
+        <div class="contacto-tarjeta">
+
+            <i class="fa-regular fa-clock"></i>
+
+            <h3>Horarios de atención</h3>
+
+            <p>Lunes a viernes</p>
+            <p>9:00 a.m. - 7:00 p.m.</p>
+
+            <p>Sábados</p>
+            <p>9:00 a.m. - 2:00 p.m.</p>
+
+        </div>
+
+        <!-- WhatsApp -->
+
+        <div class="contacto-tarjeta">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <h3>WhatsApp</h3>
+
+            <p>Comunícate con recepción</p>
+
+            <a href="https://wa.me/5255XXXXXXXX"
+            target="_blank"
+            rel="noopener noreferrer">
+
+                Enviar mensaje
+
+            </a>
+
+        </div>
+
+        <!-- Redes sociales -->
+
+        <div class="contacto-tarjeta">
+
+            <i class="fa-solid fa-share-nodes"></i>
+
+            <h3>Redes sociales</h3>
+
+            <p>Síguenos y conoce nuestras novedades.</p>
+
+            <div class="redes-sociales">
+
+                <span aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </span>
+
+                <span aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </span>
+
+                <span aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="nota-demo">
+        Información de contacto y horarios ilustrativos.
+    </p>
+
+</section>
+
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-contenedor">
+
+        <!-- Identidad del consultorio -->
+
+        <div class="footer-columna">
+
+            <a href="#inicio" class="footer-logo">
+
+                <i class="fa-solid fa-tooth"></i>
+                Dental Studio
+
+            </a>
+
+            <p class="footer-eslogan">
+                Cuidamos sonrisas, construimos confianza.
+            </p>
+
+            <p>
+                Atención odontológica integral con
+                un enfoque humano, profesional
+                y personalizado.
+            </p>
+
+            <div class="footer-redes">
+
+                <span aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </span>
+
+                <span aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </span>
+
+                <span aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </span>
+
+                <a href="https://wa.me/5255XXXXXXXX"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Navegación -->
+
+        <div class="footer-columna">
+
+            <h3>Explora</h3>
+
+            <ul class="footer-enlaces">
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#nosotros">Nosotros</a></li>
+
+                <li>
+                    <a href="#tratamientos">Especialidades</a>
+                </li>
+
+                <li><a href="#equipo">Nuestro equipo</a></li>
+
+                <li><a href="#testimonios">Testimonios</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Ubicación y horarios -->
+
+        <div class="footer-columna">
+
+            <h3>Visítanos</h3>
+
+            <div class="footer-dato">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <p>Ciudad de México, México</p>
+
+            </div>
+
+            <div class="footer-dato">
+
+                <i class="fa-regular fa-clock"></i>
+
+                <div>
+
+                    <p>Lunes a viernes</p>
+                    <p>9:00 a.m. - 7:00 p.m.</p>
+
+                    <br>
+
+                    <p>Sábados</p>
+                    <p>9:00 a.m. - 2:00 p.m.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Contacto directo -->
+
+        <div class="footer-columna">
+
+            <h3>Hablemos de tu sonrisa</h3>
+
+            <p>
+                Estamos aquí para resolver tus dudas
+                y acompañarte en tu tratamiento.
+            </p>
+
+            <a href="#contacto"
+            class="footer-whatsapp"
+            rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Escríbenos
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Parte inferior del footer -->
+
+    <div class="footer-inferior">
+
+        <p>
+            &copy; <span id="anio-footer">2026</span>
+            Dental Studio. Todos los derechos reservados.
+        </p>
+
+        <div class="footer-legales">
+
+            <span>Sitio demostrativo sin servicios clínicos reales.</span>
+
+            <span>Proyecto demostrativo</span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
